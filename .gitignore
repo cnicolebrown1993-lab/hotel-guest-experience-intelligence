@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Raw and processed datasets
+data/raw/*.csv
+data/processed/*.csv
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+
+# Tableau temporary files
+*.twbr
+*.hyper
+
+# Testing cache
+.pytest_cache/
