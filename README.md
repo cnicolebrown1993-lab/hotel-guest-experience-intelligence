@@ -1,5 +1,7 @@
 # Hotel Guest Experience Intelligence
 
+[![Pipeline validation](https://github.com/cnicolebrown1993-lab/hotel-guest-experience-intelligence/actions/workflows/pipeline-validation.yml/badge.svg)](https://github.com/cnicolebrown1993-lab/hotel-guest-experience-intelligence/actions/workflows/pipeline-validation.yml)
+
 ## Overview
 
 An end-to-end hospitality analytics project that transforms historical hotel guest reviews into actionable intelligence for hotel leadership and guest experience teams.
@@ -26,7 +28,7 @@ The project integrates Python-based data preparation, rule-based feedback classi
 | Unique hotel properties | 1,494 |
 | Countries | 6 |
 | Average guest rating | 8.40/10 |
-| Low-rating share | 16.83% |
+| Low-rating share (score below 7/10) | 16.83% |
 | Review period | August 2015 – August 2017 |
 
 ## Business Objectives
@@ -73,6 +75,7 @@ Service themes are identified using keyword-based classification rather than a t
 - pandas
 - Tableau Desktop and Tableau Public
 - Git and GitHub
+- GitHub Actions (continuous integration)
 
 ## Reproduce the Analysis
 
@@ -88,7 +91,19 @@ python -m pip install -r requirements.txt
 python src/clean_hotel_reviews.py
 ```
 
-The cleaned dataset will be generated in `data/processed/`.
+The pipeline generates `hotel_reviews_cleaned.csv`, `theme_analysis_summary.csv`, and `classification_quality_review_v2.csv` in `data/processed/`.
+
+## Automated Testing
+
+GitHub Actions runs the Python pipeline on a small, synthetic dataset using Python 3.13 and the pinned dependencies in `requirements.txt`. The test verifies exact duplicate removal, property identification, the rating threshold, review placeholder handling, representative theme classification, guest segmentation, missing coordinates, and exported results.
+
+Run the same test locally after installing the dependencies:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The synthetic test does not require the Kaggle dataset and is not a full audit of the historical data or the accuracy of the keyword classifier.
 
 ## Data Source
 
@@ -102,4 +117,4 @@ Data Analyst | Business Intelligence | Customer Experience Analytics
 
 ## Project Status
 
-Interactive dashboard published. Python data preparation pipeline completed.
+Interactive dashboard published; Python data preparation pipeline, project documentation and continuous integration configured.
