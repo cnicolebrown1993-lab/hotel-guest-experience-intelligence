@@ -10,6 +10,12 @@ The project integrates Python-based data preparation, rule-based feedback classi
 
 [View the Interactive Tableau Dashboard](https://public.tableau.com/app/profile/cassandra.brown5979/viz/Hotel_Guest_Experience_Intelligence/ExecutiveOverview)
 
+![Executive Overview](tableau/screenshots/Executive%20Overview.png)
+
+![Service Experience](tableau/screenshots/Service%20Experience.png)
+
+![Guest Intelligence](tableau/screenshots/Guest%20Intelligence.png)
+
 ## Dataset at a Glance
 
 | Metric | Value |
