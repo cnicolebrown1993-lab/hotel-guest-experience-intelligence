@@ -8,6 +8,17 @@ An end-to-end hospitality analytics project that transforms historical hotel gue
 
 The project integrates Python-based data preparation, rule-based feedback classification, data quality validation, and interactive Tableau dashboards.
 
+## Key Business Findings
+
+- **Overall satisfaction masks risk:** 8.40/10 average rating, yet 86,717 of 515,212 reviews (16.83%) scored below 7.
+- **Market and property exceptions:** the UK had the highest observed low-rating share (18.3%); the ten highest-ranked eligible properties were at or above 50.0% with a 100-review minimum.
+- **Service prioritization:** food/beverage was the most prevalent negative theme (17.3%), while reviews mentioning cleanliness and staff/service in negative text were low-rated 51.1% and 46.1% of the time, respectively.
+- **Guest segments:** business reviews had a 24.3% low-rating share versus 15.2% for leisure, a 9.1-percentage-point gap. Solo travelers also showed elevated dissatisfaction (21.3%).
+
+The recommended approach is to prioritize staff service recovery and room-quality controls, investigate property exceptions, and test targeted business-guest improvements. These are historical associations, not current hotel performance or causal estimates.
+
+[Read the full business findings, recommendations, and 30/60/90-day operational action plan](docs/business-findings.md)
+
 ## Executive Dashboard
 
 [View the Interactive Tableau Dashboard](https://public.tableau.com/app/profile/cassandra.brown5979/viz/Hotel_Guest_Experience_Intelligence/ExecutiveOverview)
@@ -117,4 +128,4 @@ Data Analyst | Business Intelligence | Customer Experience Analytics
 
 ## Project Status
 
-Interactive dashboard published; Python data preparation pipeline, project documentation and continuous integration configured.
+Portfolio case study complete: interactive dashboard published, reproducible Python data preparation, documented business recommendations, and automated validation via GitHub Actions.
